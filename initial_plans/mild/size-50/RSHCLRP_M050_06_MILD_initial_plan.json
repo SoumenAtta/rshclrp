@@ -1,0 +1,120 @@
+{
+  "instance_content_sha256": "f2f1768ed10a51be09521f564ce0c1dcf25d12e0b7effdb2b1da0c9f1ecfd828",
+  "instance_id": "RSHCLRP_M050_06_MILD",
+  "open_bases": [
+    0,
+    2,
+    3
+  ],
+  "routes": [
+    {
+      "base": 0,
+      "caregiver": 0,
+      "tasks": [
+        3,
+        12,
+        17,
+        1,
+        32,
+        25
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 1,
+      "tasks": [
+        4,
+        18,
+        22,
+        14,
+        23,
+        0
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 2,
+      "tasks": [
+        15,
+        24,
+        29,
+        19,
+        30,
+        21,
+        2,
+        11
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 3,
+      "tasks": [
+        10,
+        33,
+        45,
+        9,
+        13
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 4,
+      "tasks": [
+        26,
+        7,
+        37,
+        43,
+        28
+      ]
+    },
+    {
+      "base": 2,
+      "caregiver": 5,
+      "tasks": [
+        35,
+        20,
+        8,
+        39
+      ]
+    },
+    {
+      "base": 2,
+      "caregiver": 6,
+      "tasks": [
+        34,
+        42,
+        38,
+        44
+      ]
+    },
+    {
+      "base": 2,
+      "caregiver": 7,
+      "tasks": [
+        36,
+        16,
+        27,
+        48
+      ]
+    },
+    {
+      "base": 3,
+      "caregiver": 8,
+      "tasks": [
+        5,
+        6,
+        46,
+        40
+      ]
+    },
+    {
+      "base": 3,
+      "caregiver": 9,
+      "tasks": [
+        41,
+        31,
+        47
+      ]
+    }
+  ]
+}

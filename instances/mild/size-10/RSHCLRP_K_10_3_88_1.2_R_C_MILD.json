@@ -1,0 +1,639 @@
+{
+  "bases": [
+    {
+      "capacity": 2,
+      "depart_location": 0,
+      "id": 0,
+      "opening_cost": 0,
+      "return_location": 11
+    },
+    {
+      "capacity": 1,
+      "depart_location": 6,
+      "id": 1,
+      "opening_cost": 360000000,
+      "return_location": 6
+    },
+    {
+      "capacity": 1,
+      "depart_location": 2,
+      "id": 2,
+      "opening_cost": 480000000,
+      "return_location": 2
+    },
+    {
+      "capacity": 1,
+      "depart_location": 9,
+      "id": 3,
+      "opening_cost": 480000000,
+      "return_location": 9
+    },
+    {
+      "capacity": 1,
+      "depart_location": 3,
+      "id": 4,
+      "opening_cost": 360000000,
+      "return_location": 3
+    }
+  ],
+  "caregivers": [
+    {
+      "activation_cost": 180000000,
+      "allowed_bases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 999990000000,
+      "id": 0,
+      "max_service_ticks": 1918400000,
+      "max_visits": 6,
+      "start": 0
+    },
+    {
+      "activation_cost": 240000000,
+      "allowed_bases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 999990000000,
+      "id": 1,
+      "max_service_ticks": 1300200000,
+      "max_visits": 5,
+      "start": 0
+    },
+    {
+      "activation_cost": 180000000,
+      "allowed_bases": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "end": 999990000000,
+      "id": 2,
+      "max_service_ticks": 277200000,
+      "max_visits": 2,
+      "start": 0
+    }
+  ],
+  "content_sha256": "bb2d7603dbaee305bfa1ec1d1af6f788a0cf8e0270b8592591ec93c5c7dd1233",
+  "cost_scale": 10000000,
+  "groups": [
+    {
+      "id": 0,
+      "latest": 6730000000,
+      "location": 2,
+      "release": 5530000000,
+      "source_node_index": 2,
+      "tasks": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "latest": 10630000000,
+      "location": 3,
+      "release": 9430000000,
+      "source_node_index": 3,
+      "tasks": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "latest": 6130000000,
+      "location": 4,
+      "release": 4930000000,
+      "source_node_index": 4,
+      "tasks": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "latest": 8350000000,
+      "location": 5,
+      "release": 7150000000,
+      "source_node_index": 5,
+      "tasks": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": 4,
+      "latest": 9220000000,
+      "location": 6,
+      "release": 8020000000,
+      "source_node_index": 6,
+      "tasks": [
+        5
+      ]
+    },
+    {
+      "id": 5,
+      "latest": 7010000000,
+      "location": 7,
+      "release": 5810000000,
+      "source_node_index": 7,
+      "tasks": [
+        6
+      ]
+    },
+    {
+      "id": 6,
+      "latest": 7040000000,
+      "location": 9,
+      "release": 5840000000,
+      "source_node_index": 9,
+      "tasks": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 7,
+      "latest": 9440000000,
+      "location": 10,
+      "release": 8240000000,
+      "source_node_index": 10,
+      "tasks": [
+        9
+      ]
+    }
+  ],
+  "id": "RSHCLRP_K_10_3_88_1.2_R_C_MILD",
+  "preference_weight": 1,
+  "profile": "mild",
+  "provenance": {
+    "base_site_rule": "deterministic farthest-point sites under symmetric round-trip distance",
+    "caregiver_dependent_services_normalized": [],
+    "distance_origin": "supplied_directed_matrix",
+    "excluded_patients": [
+      {
+        "maximum_lag": "13",
+        "minimum_lag": "11",
+        "reason": "nonzero_lag_or_unsupported_service_count",
+        "service_types": [
+          3,
+          4
+        ],
+        "source_node_index": 1
+      },
+      {
+        "maximum_lag": "20",
+        "minimum_lag": "18",
+        "reason": "nonzero_lag_or_unsupported_service_count",
+        "service_types": [
+          1,
+          5
+        ],
+        "source_node_index": 8
+      }
+    ],
+    "feasibility_construction": {
+      "controlled_profiles": "only service uncertainty and profile identity change; routes, caps, costs and timing bounds are shared",
+      "initial_plan_method": "release-ordered distinct-qualified greedy assignment followed by capacitated base assignment",
+      "policy": "extend_only_violated_bounds_at_strong_profile",
+      "strong_profile_rate": "0.20",
+      "timing_buffer_ticks": 10000000,
+      "timing_changes": {
+        "shift_ends": [],
+        "visit_deadlines": []
+      },
+      "visit_margin": "0.20",
+      "workload_margin": "0.10"
+    },
+    "generation_config_sha256": "7b34f21ddaeda5326be28548e1ee577ff8d2e36003717c8d821a380872350bea",
+    "generator_version": "rshclrp-generator-1",
+    "parser_format": "sectioned-or-opl",
+    "patient_policy": "retain_single_and_zero_lag_double_service",
+    "preference_rule": "hash-selected preferred qualified caregiver; independently of initial plan",
+    "retained_tasks": 10,
+    "retained_visits": 8,
+    "seed": 20261114,
+    "service_duration_policy": "maximum_over_qualified_caregivers",
+    "service_factor_rule": "(original service type - 1) modulo service factor count",
+    "time_rounding": "ceil to integer ticks; Euclidean distances rounded upward exactly",
+    "upstream": {
+      "collection": "hardest",
+      "commit": "262c7b89938ca817b927d4287e709252844b63fd",
+      "curation_metadata": {
+        "conf.id": "1.2_R_C",
+        "cost.GA": "113.7",
+        "cost.LP": "17.6834",
+        "density": "1.2",
+        "depot.placement": "R",
+        "gap": "84.4473175021988",
+        "gen.seed": "88",
+        "instance": "HHCRSP_10_3_88_1.2_R_C",
+        "node.placement": "C",
+        "nodes": "10",
+        "selection": "hardest",
+        "unused.vehi": "1",
+        "vehi": "3"
+      },
+      "family": "kummer2021",
+      "git_blob_sha1": "78ae1d8f2b01c670127057df7d26afdaab899af5",
+      "id": "HHCRSP_10_3_88_1.2_R_C",
+      "path": "kummer2021/instances/instances-10/HHCRSP_10_3_88_1.2_R_C.txt",
+      "public_id": "K_10_3_88_1.2_R_C",
+      "repository": "https://github.com/afkummer/hhcrsp-dataset-2021",
+      "sha256": "59c7de55b9119bdb772f95d2607801a999d2aae2a91080c4393eb93f9139337a",
+      "size": 10
+    }
+  },
+  "required_open_bases": [
+    0
+  ],
+  "schema_version": "rshclrp-1",
+  "tasks": [
+    {
+      "eligible": [
+        0
+      ],
+      "group": 0,
+      "id": 0,
+      "preference_penalties": {
+        "0": 0
+      },
+      "service": 230000000,
+      "service_loads": [
+        0,
+        0,
+        11500000,
+        0
+      ],
+      "source_service_type": 3
+    },
+    {
+      "eligible": [
+        1,
+        2
+      ],
+      "group": 1,
+      "id": 1,
+      "preference_penalties": {
+        "1": 0,
+        "2": 60000000
+      },
+      "service": 210000000,
+      "service_loads": [
+        10500000,
+        0,
+        0,
+        0
+      ],
+      "source_service_type": 5
+    },
+    {
+      "eligible": [
+        1
+      ],
+      "group": 2,
+      "id": 2,
+      "preference_penalties": {
+        "1": 0
+      },
+      "service": 300000000,
+      "service_loads": [
+        0,
+        15000000,
+        0,
+        0
+      ],
+      "source_service_type": 6
+    },
+    {
+      "eligible": [
+        0
+      ],
+      "group": 3,
+      "id": 3,
+      "preference_penalties": {
+        "0": 0
+      },
+      "service": 180000000,
+      "service_loads": [
+        0,
+        9000000,
+        0,
+        0
+      ],
+      "source_service_type": 2
+    },
+    {
+      "eligible": [
+        1
+      ],
+      "group": 3,
+      "id": 4,
+      "preference_penalties": {
+        "1": 0
+      },
+      "service": 150000000,
+      "service_loads": [
+        0,
+        0,
+        0,
+        7500000
+      ],
+      "source_service_type": 4
+    },
+    {
+      "eligible": [
+        1
+      ],
+      "group": 4,
+      "id": 5,
+      "preference_penalties": {
+        "1": 0
+      },
+      "service": 410000000,
+      "service_loads": [
+        0,
+        20500000,
+        0,
+        0
+      ],
+      "source_service_type": 6
+    },
+    {
+      "eligible": [
+        0
+      ],
+      "group": 5,
+      "id": 6,
+      "preference_penalties": {
+        "0": 0
+      },
+      "service": 390000000,
+      "service_loads": [
+        0,
+        0,
+        19500000,
+        0
+      ],
+      "source_service_type": 3
+    },
+    {
+      "eligible": [
+        0
+      ],
+      "group": 6,
+      "id": 7,
+      "preference_penalties": {
+        "0": 0
+      },
+      "service": 400000000,
+      "service_loads": [
+        20000000,
+        0,
+        0,
+        0
+      ],
+      "source_service_type": 1
+    },
+    {
+      "eligible": [
+        1
+      ],
+      "group": 6,
+      "id": 8,
+      "preference_penalties": {
+        "1": 0
+      },
+      "service": 180000000,
+      "service_loads": [
+        0,
+        0,
+        0,
+        9000000
+      ],
+      "source_service_type": 4
+    },
+    {
+      "eligible": [
+        0
+      ],
+      "group": 7,
+      "id": 9,
+      "preference_penalties": {
+        "0": 0
+      },
+      "service": 420000000,
+      "service_loads": [
+        0,
+        21000000,
+        0,
+        0
+      ],
+      "source_service_type": 2
+    }
+  ],
+  "time_scale": 10000000,
+  "time_unit": "upstream_time_unit",
+  "travel_ticks": [
+    [
+      0,
+      350000000,
+      360000000,
+      330000000,
+      390000000,
+      0,
+      390000000,
+      360000000,
+      360000000,
+      360000000,
+      350000000,
+      0
+    ],
+    [
+      350000000,
+      0,
+      30000000,
+      120000000,
+      70000000,
+      350000000,
+      130000000,
+      90000000,
+      90000000,
+      100000000,
+      80000000,
+      350000000
+    ],
+    [
+      350000000,
+      40000000,
+      0,
+      130000000,
+      50000000,
+      350000000,
+      130000000,
+      90000000,
+      90000000,
+      100000000,
+      90000000,
+      350000000
+    ],
+    [
+      320000000,
+      130000000,
+      130000000,
+      0,
+      110000000,
+      320000000,
+      90000000,
+      70000000,
+      50000000,
+      60000000,
+      60000000,
+      320000000
+    ],
+    [
+      370000000,
+      70000000,
+      50000000,
+      110000000,
+      0,
+      370000000,
+      120000000,
+      80000000,
+      80000000,
+      90000000,
+      70000000,
+      370000000
+    ],
+    [
+      0,
+      350000000,
+      360000000,
+      330000000,
+      390000000,
+      0,
+      390000000,
+      360000000,
+      360000000,
+      360000000,
+      350000000,
+      0
+    ],
+    [
+      380000000,
+      130000000,
+      130000000,
+      90000000,
+      120000000,
+      380000000,
+      0,
+      110000000,
+      90000000,
+      100000000,
+      100000000,
+      380000000
+    ],
+    [
+      350000000,
+      90000000,
+      90000000,
+      70000000,
+      80000000,
+      350000000,
+      120000000,
+      0,
+      50000000,
+      50000000,
+      30000000,
+      350000000
+    ],
+    [
+      350000000,
+      100000000,
+      90000000,
+      50000000,
+      80000000,
+      350000000,
+      90000000,
+      40000000,
+      0,
+      20000000,
+      30000000,
+      350000000
+    ],
+    [
+      350000000,
+      110000000,
+      100000000,
+      60000000,
+      90000000,
+      350000000,
+      100000000,
+      50000000,
+      20000000,
+      0,
+      30000000,
+      350000000
+    ],
+    [
+      350000000,
+      90000000,
+      90000000,
+      60000000,
+      70000000,
+      350000000,
+      110000000,
+      30000000,
+      40000000,
+      40000000,
+      0,
+      350000000
+    ],
+    [
+      0,
+      350000000,
+      360000000,
+      330000000,
+      390000000,
+      0,
+      390000000,
+      360000000,
+      360000000,
+      360000000,
+      350000000,
+      0
+    ]
+  ],
+  "uncertainty": {
+    "service": {
+      "factors": 4,
+      "gamma": 1,
+      "rate": "0.05"
+    },
+    "travel": {
+      "factors": 4,
+      "gamma": 1,
+      "rate": "0.15"
+    }
+  },
+  "zones": [
+    null,
+    2,
+    2,
+    3,
+    2,
+    0,
+    1,
+    3,
+    3,
+    3,
+    3,
+    null
+  ]
+}
