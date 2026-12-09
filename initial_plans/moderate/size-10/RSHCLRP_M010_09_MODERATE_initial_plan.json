@@ -1,0 +1,37 @@
+{
+  "instance_content_sha256": "2e3a4cb7047a6c4537a412b4d99dd0fbe844c6c81f158f8ce04a9d13b969a321",
+  "instance_id": "RSHCLRP_M010_09_MODERATE",
+  "open_bases": [
+    0,
+    1
+  ],
+  "routes": [
+    {
+      "base": 1,
+      "caregiver": 0,
+      "tasks": [
+        3,
+        0
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 1,
+      "tasks": [
+        1,
+        5,
+        7,
+        2
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 2,
+      "tasks": [
+        4,
+        8,
+        6
+      ]
+    }
+  ]
+}

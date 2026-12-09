@@ -1,0 +1,65 @@
+{
+  "instance_content_sha256": "273293d3f6cc9d1f1f8dc2781372023a76ff6d05adb590333e914660a8f70fbb",
+  "instance_id": "RSHCLRP_M025_02_MODERATE",
+  "open_bases": [
+    0,
+    2
+  ],
+  "routes": [
+    {
+      "base": 0,
+      "caregiver": 0,
+      "tasks": [
+        8,
+        13,
+        16,
+        1,
+        9,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 1,
+      "tasks": [
+        10,
+        2,
+        15,
+        14,
+        11
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 2,
+      "tasks": [
+        0,
+        12,
+        4,
+        21,
+        23
+      ]
+    },
+    {
+      "base": 2,
+      "caregiver": 3,
+      "tasks": [
+        7,
+        19,
+        17,
+        22,
+        24
+      ]
+    },
+    {
+      "base": 2,
+      "caregiver": 4,
+      "tasks": [
+        20,
+        18
+      ]
+    }
+  ]
+}

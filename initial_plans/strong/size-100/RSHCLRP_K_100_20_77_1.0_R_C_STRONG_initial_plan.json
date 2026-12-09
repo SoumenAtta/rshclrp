@@ -1,0 +1,231 @@
+{
+  "instance_content_sha256": "ee99b06ba23bd40364b6f10d1b41709e5b727e353643d8db6418295a565f0219",
+  "instance_id": "RSHCLRP_K_100_20_77_1.0_R_C_STRONG",
+  "open_bases": [
+    0,
+    1,
+    3
+  ],
+  "routes": [
+    {
+      "base": 0,
+      "caregiver": 0,
+      "tasks": [
+        41,
+        7,
+        22,
+        69,
+        9,
+        81,
+        43
+      ]
+    },
+    {
+      "base": 3,
+      "caregiver": 1,
+      "tasks": [
+        60,
+        19,
+        35,
+        63,
+        34,
+        82
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 2,
+      "tasks": [
+        28,
+        0,
+        87,
+        6,
+        18,
+        71,
+        80
+      ]
+    },
+    {
+      "base": 3,
+      "caregiver": 3,
+      "tasks": [
+        88,
+        47,
+        30,
+        95,
+        76
+      ]
+    },
+    {
+      "base": 3,
+      "caregiver": 4,
+      "tasks": [
+        89,
+        54,
+        94,
+        59,
+        91,
+        50
+      ]
+    },
+    {
+      "base": 3,
+      "caregiver": 5,
+      "tasks": [
+        66,
+        20,
+        4,
+        40,
+        73,
+        33
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 6,
+      "tasks": [
+        15,
+        97,
+        32,
+        78,
+        90
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 7,
+      "tasks": [
+        14,
+        39,
+        31,
+        56,
+        51,
+        75,
+        85
+      ]
+    },
+    {
+      "base": 3,
+      "caregiver": 8,
+      "tasks": [
+        57,
+        83,
+        46,
+        3,
+        55,
+        13
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 9,
+      "tasks": [
+        25,
+        37,
+        99,
+        44,
+        61
+      ]
+    },
+    {
+      "base": 1,
+      "caregiver": 10,
+      "tasks": [
+        49,
+        36,
+        64,
+        86
+      ]
+    },
+    {
+      "base": 1,
+      "caregiver": 11,
+      "tasks": [
+        42,
+        38,
+        11,
+        52,
+        65
+      ]
+    },
+    {
+      "base": 1,
+      "caregiver": 12,
+      "tasks": [
+        92,
+        1,
+        45,
+        77
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 13,
+      "tasks": [
+        17,
+        27,
+        29,
+        96
+      ]
+    },
+    {
+      "base": 1,
+      "caregiver": 14,
+      "tasks": [
+        48,
+        62,
+        16,
+        79
+      ]
+    },
+    {
+      "base": 1,
+      "caregiver": 15,
+      "tasks": [
+        53,
+        10,
+        12,
+        24
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 16,
+      "tasks": [
+        26,
+        23,
+        2,
+        70
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 17,
+      "tasks": [
+        67,
+        84,
+        93,
+        74
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 18,
+      "tasks": [
+        58,
+        68,
+        98
+      ]
+    },
+    {
+      "base": 0,
+      "caregiver": 19,
+      "tasks": [
+        8,
+        21,
+        5,
+        72
+      ]
+    }
+  ]
+}
